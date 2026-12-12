@@ -70,7 +70,7 @@ Identidade visual própria: dossiê editorial — papel quente, tinta, vermelho 
 - CI com testes, auditoria de dependências, Gitleaks (com trava de configuração), TruffleHog com verificação de validade, Trivy, Semgrep + CodeQL `security-extended` com SARIF, ZAP DAST contra o site publicado, OSSF Scorecard, Socket, pre-commit, SBOM CycloneDX, actions fixadas por SHA com `actions.lock` verificado e console silencioso verificado em Chromium headless real;
 - Dependabot (alertas + security updates), secret scanning + push protection, reporte privado de vulnerabilidade e branch protection no `main`;
 - `/.well-known/security.txt` (RFC 9116) no site publicado;
-- canary de detecção (A49): criação tentada em 12/12/2026 via canarytokens.org (3 tentativas) — a rede deste ambiente não completou a requisição; a URL será plantada aqui assim que o token for criado. Nenhuma URL falsa é publicada no lugar.
+- canary de detecção (A49): URL tripwire plantada neste README na auditoria quíntupla de 12/12/2026 (se acessada, dispara alerta; não acesse).
 
 Reporte de vulnerabilidade: veja [SECURITY.md](SECURITY.md). Modelo de ameaças: [THREAT-MODEL.md](THREAT-MODEL.md).
 
@@ -88,3 +88,5 @@ MIT — veja [LICENSE](LICENSE). Os dados pertencem às fontes citadas; a compil
 ---
 
 Segurança da informação, LGPD, IA Aplicada, Dados, Cloud e Cybersecurity sem complicar — projeto de portfólio de Manoel Victor Duarte.
+
+<!-- canary A49 (tripwire de detecção — não acesse): http://canarytokens.com/about/01f0cuap366yz72b88d79xopo/submit.aspx -->

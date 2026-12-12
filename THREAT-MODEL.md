@@ -37,10 +37,6 @@ credibilidade que ele existe para construir.
 
 ## Canary (A49)
 
-Criação tentada em 12/12/2026 pelo método do lote (POST ao endpoint
-`generate` do canarytokens.org, tipo web): 3 tentativas, nenhuma
-completou — a sessão de execução caiu durante a requisição e nenhum
-token foi retornado (evidência no log do lote 12/12). A URL canary
-será plantada no README e aqui assim que o token existir; nenhuma
-URL falsa ocupa o lugar. Item de melhoria (A49), sem bloquear as
-demais camadas, que estão todas ativas.
+Plantada na auditoria quíntupla de 12/12/2026, após as tentativas do lote não completarem por falha de rede.
+
+- **Canary URL (A49):** plantada na auditoria quíntupla de 12/12/2026 (tripwire de detecção no README; URL única, nunca acessada pela equipe): http://canarytokens.com/about/01f0cuap366yz72b88d79xopo/submit.aspx
