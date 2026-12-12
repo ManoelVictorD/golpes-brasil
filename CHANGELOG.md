@@ -12,3 +12,8 @@
 - Site estático sem build, zero dependência de runtime, identidade
   visual própria (dossiê editorial), CSP estrita, console silencioso
   verificado, CI completo de segurança e Pages via workflow.
+
+- Publicação verificada em 12/12/2026: CI verde (10 jobs + dependency
+  review em PR), Pages 200, ZAP sem finding HIGH, branch protection
+  ativa no `main` (checks obrigatórios, sem exigência de PR) e este
+  commit como prova de push via API com a proteção ativa.
