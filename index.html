@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golpes Brasil — o tamanho do golpe, com fonte em cada número</title>
+  <meta name="description" content="Dashboard público dos golpes no Brasil: funil da tentativa à perda, canais, registro policial, Pix e MED, impacto na economia. Cada número com fonte citada (GASA, INCC, FBSP, Banco Central, Febraban, DataSenado) e o que não foi verificado fora da vitrine.">
+  <!-- CSP via meta (GitHub Pages não permite header). Sem frame-ancestors aqui:
+       a diretiva só vale por header HTTP e geraria mensagem no console (A39);
+       a proteção contra framing é o frame-buster em src/app.mjs. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FAF3E7'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23B4232A' stroke-width='5'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='bold' fill='%23B4232A' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="masthead">
+    <div class="masthead-interno">
+      <p class="edicao">Dossiê público · dados verificados em 12/12/2026 · cada número com fonte</p>
+      <h1>Golpes <span class="carimbo-titulo">Brasil</span></h1>
+      <p class="subtitulo">O problema é invisível porque os números vivem espalhados — pesquisa de vitimização, boletim de ocorrência, perda do setor bancário, devolução no Pix. Aqui eles ficam lado a lado, <strong>sem somar o que não se soma</strong>: cada fonte mede uma coisa, e o método vai escrito junto do número.</p>
+      <nav class="sumario" aria-label="Sumário">
+        <a href="#funil">O funil</a>
+        <a href="#canais">Canais e tipos</a>
+        <a href="#registro">Registro policial</a>
+        <a href="#pix">Pix e devolução</a>
+        <a href="#economia">Impacto na economia</a>
+        <a href="#medicoes">Quem mede o quê</a>
+        <a href="#tabela">Todos os números</a>
+        <a href="#a-verificar">A verificar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="kpis" aria-label="Números de capa">
+      <article class="kpi"><p class="kpi-valor" id="kpi-contato">—</p><p class="kpi-rotulo">dos brasileiros tiveram contato com tentativa de golpe em 12 meses</p><p class="fonte" data-fonte="gasa"></p></article>
+      <article class="kpi"><p class="kpi-valor" id="kpi-vitimas">—</p><p class="kpi-rotulo">de adultos perderam dinheiro — prejuízo estimado de R$ 21,2 bilhões</p><p class="fonte" data-fonte="gasa"></p></article>
+      <article class="kpi"><p class="kpi-valor" id="kpi-registro">—</p><p class="kpi-rotulo">registros de estelionato em 2025 — 258 por hora nas delegacias</p><p class="fonte" data-fonte="fbsp"></p></article>
+      <article class="kpi"><p class="kpi-valor" id="kpi-med">—</p><p class="kpi-rotulo">do valor contestado no Pix voltou às vítimas pelo MED</p><p class="fonte" data-fonte="bcb"></p></article>
+    </section>
+
+    <section id="funil" class="secao">
+      <h2>1 · O funil do golpe</h2>
+      <p class="lede">De cada 100 adultos, 81 foram abordados, 39 interagiram, 10 perderam dinheiro — e só 4 denunciaram. É por isso que o boletim de ocorrência enxerga uma fração do problema. Clique numa etapa para ver a conversão.</p>
+      <div id="funil-grafico" class="funil" role="group" aria-label="Etapas do funil"></div>
+      <p id="funil-detalhe" class="detalhe" aria-live="polite"></p>
+      <p class="fonte" data-fonte="gasa"></p>
+    </section>
+
+    <section id="canais" class="secao">
+      <h2>2 · Por onde o golpe chega — e com que história</h2>
+      <p class="lede">A ligação telefônica ainda é o canal mais citado, à frente dos aplicativos de mensagem. Percentuais de entrevistados que citaram cada canal (uma pessoa pode citar vários — não somam 100%). Clique numa barra para o detalhe.</p>
+      <div class="grade-2">
+        <div>
+          <h3>Canais de contato</h3>
+          <div id="canais-grafico"></div>
+        </div>
+        <div>
+          <h3>Tipos nas interações relatadas</h3>
+          <div id="tipos-grafico"></div>
+          <h3>Como o dinheiro sai (entre quem perdeu)</h3>
+          <div id="meios-grafico"></div>
+        </div>
+      </div>
+      <p id="canais-detalhe" class="detalhe" aria-live="polite"></p>
+      <p class="fonte" data-fonte="gasa"></p>
+    </section>
+
+    <section id="registro" class="secao">
+      <h2>3 · O que chega à delegacia</h2>
+      <p class="lede">O estelionato virou o crime patrimonial mais registrado do país. Mas registro mede quem foi à polícia — com só 4% denunciando, a delegacia vê a ponta.</p>
+      <div class="grade-2">
+        <div id="serie-estelionato"></div>
+        <div class="relogio">
+          <p class="relogio-numero"><span id="relogio-contagem">0</span></p>
+          <p>registros de estelionato <strong>desde que você abriu esta página</strong>, no ritmo de 2025 (258 por hora — um a cada ~14 segundos). <em>Valor derivado do ritmo anual publicado; não é contagem ao vivo da polícia.</em></p>
+          <ul class="mini-lista" id="registro-mini"></ul>
+        </div>
+      </div>
+      <p class="fonte" data-fonte="fbsp"></p>
+    </section>
+
+    <section id="pix" class="secao">
+      <h2>4 · Pix: escala gigante, devolução pequena</h2>
+      <p class="lede">O Pix movimentou R$ 35,36 trilhões em 2025. A fraude é uma fração disso — e mesmo assim são bilhões, com só 8,2% do valor contestado voltando pelo Mecanismo Especial de Devolução (MED).</p>
+      <div class="grade-2">
+        <div>
+          <h3>Perdas com fraudes no Pix (Banco Central, via LAI)</h3>
+          <div id="serie-pix"></div>
+          <h3>Perdas declaradas pelo setor bancário (Febraban)</h3>
+          <div id="serie-febraban"></div>
+        </div>
+        <div>
+          <h3>Devolução pelo MED (nov/2021 a jun/2025)</h3>
+          <div id="med-grafico"></div>
+          <ul class="mini-lista" id="pix-mini"></ul>
+        </div>
+      </div>
+      <p class="fonte" data-fonte="bcb"></p>
+      <p class="fonte" data-fonte="febraban"></p>
+    </section>
+
+    <section id="economia" class="secao">
+      <h2>5 · O golpe na economia inteira</h2>
+      <p class="lede">O dinheiro levado deixa de virar consumo, produção e emprego. O INCC estima até R$ 57,8 bilhões de PIB não realizado por ano — empresas e consumidores com metodologias distintas, <strong>que não se somam como cifra única</strong>.</p>
+      <div id="economia-grafico"></div>
+      <div class="simulador">
+        <h3>Simulador: e se a perda fosse sua?</h3>
+        <p>Aplique os coeficientes publicados pelo INCC a um valor hipotético. <em>É a conta do estudo sobre o valor que você digitar — não é uma medição nova.</em></p>
+        <label for="sim-valor">Valor perdido no golpe (R$)</label>
+        <input id="sim-valor" type="number" min="0" step="10" value="1287" inputmode="decimal">
+        <p id="sim-resultado" class="detalhe" aria-live="polite"></p>
+      </div>
+      <p class="fonte" data-fonte="incc"></p>
+    </section>
+
+    <section id="medicoes" class="secao">
+      <h2>6 · Quem mede o quê — por que os números divergem</h2>
+      <p class="lede">16,5 milhões, 24 milhões, 40,85 milhões de vítimas: os três números existem e nenhum está “errado” — cada pesquisa pergunta outra coisa, em outro período, com outra definição. Comparar sem método é como o golpe vira manchete vazia.</p>
+      <div id="medicoes-tabela"></div>
+    </section>
+
+    <section id="tabela" class="secao">
+      <h2>7 · Todos os números, com fonte</h2>
+      <div class="filtros">
+        <div class="campo">
+          <label for="filtro-fonte">Fonte</label>
+          <select id="filtro-fonte"></select>
+        </div>
+        <div class="campo campo-busca">
+          <label for="filtro-busca">Buscar indicador</label>
+          <input id="filtro-busca" type="search" placeholder="Ex.: Pix, canal, emprego…" autocomplete="off">
+        </div>
+        <button type="button" id="exportar-csv" class="botao">Exportar CSV</button>
+        <button type="button" id="exportar-json" class="botao botao-claro">Exportar JSON</button>
+      </div>
+      <p id="tabela-resumo" class="detalhe" aria-live="polite"></p>
+      <div class="tabela-wrap">
+        <table id="tabela-indicadores">
+          <thead><tr><th>Indicador</th><th>Valor</th><th>Período</th><th>Fonte</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="fontes" class="secao">
+      <h2>Fontes e método</h2>
+      <div id="fontes-lista"></div>
+      <p class="nota">Verificação feita em 12/12/2026, lendo as páginas citadas. Republicações foram usadas quando o relatório primário não está em página aberta; a fonte nomeada é sempre quem produziu o número, e o link aponta para onde ele foi conferido. Valor derivado (conversão, ritmo por hora, simulador) é rotulado como derivado onde aparece.</p>
+    </section>
+
+    <section id="a-verificar" class="secao secao-alerta">
+      <h2>A verificar — fora da vitrine</h2>
+      <p class="lede">Números vistos em busca mas <strong>não confirmados</strong> em página lida, ou com divergência entre fontes. Ficam aqui, rotulados, até a fonte primária confirmar. Nenhum deles é apresentado como fato neste dashboard.</p>
+      <ul id="a-verificar-lista" class="verificar-lista"></ul>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p><strong>Golpes Brasil</strong> — dashboard público, código aberto (MIT), custo zero, sem coleta de dados: esta página não envia nada para servidor nenhum.</p>
+    <p>Segurança da informação, LGPD, IA Aplicada e Cybersecurity sem complicar — projeto de portfólio de Manoel Victor Duarte.</p>
+    <p><a href="https://github.com/ManoelVictorD/golpes-brasil">Código-fonte e dados no GitHub</a> · <a href="data/indicadores.csv">CSV dos indicadores</a></p>
+  </footer>
+
+  <script type="module" src="src/app.mjs"></script>
+</body>
+</html>

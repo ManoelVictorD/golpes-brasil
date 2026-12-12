@@ -1,0 +1,42 @@
+[
+  {
+    "rotulo": "Média de 202 tentativas de golpe por pessoa em 12 meses",
+    "motivo": "Visto em uma única matéria de republicação; não confirmado na cobertura principal do estudo INCC/GASA lida.",
+    "onde": "https://www.curitibafun.com.br/golpes-digitais-tiram-r-212-bilhoes-dos-brasileiros-e-podem-deixar-de-gerar-ate-r-162-bilhoes-no-pib/"
+  },
+  {
+    "rotulo": "64% de quem sofreu tentativa foi abordado pelo WhatsApp (Brasil)",
+    "motivo": "O dado verificado é regional: 61% na América do Sul (Brasil + Argentina) citam WhatsApp, contra 36% na média global. O recorte só-Brasil de 64% não foi confirmado em página lida.",
+    "onde": "https://kyv.bio/blog/golpe-whatsapp-clonado"
+  },
+  {
+    "rotulo": "54% das vítimas enviaram dinheiro por pagamento instantâneo",
+    "motivo": "Diverge do recorte lido na cobertura do estudo (33% transferência tradicional, 32% pagamento instantâneo). Definições podem diferir; sem o relatório primário, não entra como fato.",
+    "onde": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+  },
+  {
+    "rotulo": "Falsa central/falso advogado: 14,6 mil denúncias e R$ 2,8 bilhões de prejuízo",
+    "motivo": "Citada em workshop de banco sem período e base explicitados na matéria lida em busca; falta a fonte primária com recorte e período.",
+    "onde": "https://tiinside.com.br/03/12/2026/itau-alerta-para-epidemia-de-golpes-financeiros-e-aponta-avanco-da-engenharia-social-com-ia/"
+  },
+  {
+    "rotulo": "Tipos mais citados por vítimas de golpes bancários: clonagem/troca de cartão 45%, WhatsApp 34%, falsa central 31%",
+    "motivo": "Levantamento Febraban de jun/2025 citado em matéria; percentual é entre quem sofreu golpe ou tentativa — base diferente da GASA. Confirmar no Observatório de Golpes da Febraban antes de publicar como fato.",
+    "onde": "https://www.correiogaucho.com.br/2026/12/golpes-na-internet-avancam-no-brasil.html"
+  },
+  {
+    "rotulo": "Recuperação do dinheiro: 20% das vítimas recuperam (GASA) × 7% reaveram via bancos",
+    "motivo": "Duas leituras do mesmo estudo com bases diferentes (recuperar por qualquer via × reaver por meio dos bancos). Sem o relatório primário, os dois números ficam fora da vitrine; o fato verificado é o MED: 8,2% do valor contestado voltou.",
+    "onde": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+  },
+  {
+    "rotulo": "R$ 7,77 bilhões em contestações de Pix aceitas pelos bancos em 2025 (R$ 0,70 bilhão devolvido pelo MED)",
+    "motivo": "Número atribuído ao Banco Central em matéria jurídica; confirmar na base de dados abertos do BC antes de publicar como fato.",
+    "onde": "https://revistakdea360.com.br/noticia/101867/golpe-da-falsa-central-o-stj-ja-mostrou-quando-o-banco-paga-a-conta"
+  },
+  {
+    "rotulo": "26,3 milhões de brasileiros vítimas de golpe em 2025 (vitimização FBSP)",
+    "motivo": "Citado em post e em compilação de estatísticas; confirmar no Anuário 2026 (texto da pesquisa de vitimização) antes de publicar como fato.",
+    "onde": "https://www.tripletrad.com.br/golpes-do-pix/"
+  }
+]

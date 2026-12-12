@@ -1,0 +1,458 @@
+[
+  {
+    "indicador": "Tiveram contato com tentativa de golpe",
+    "valor": 81,
+    "unidade": "%",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Chegaram a interagir com o golpista",
+    "valor": 39,
+    "unidade": "%",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Perderam dinheiro",
+    "valor": 10,
+    "unidade": "%",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Denunciaram às autoridades",
+    "valor": 4,
+    "unidade": "%",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Adultos que perderam dinheiro (estimativa)",
+    "valor": 16.5,
+    "unidade": "milhões de pessoas",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Prejuízo estimado dos consumidores",
+    "valor": 21.2,
+    "unidade": "R$ bilhões",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Perda média por vítima",
+    "valor": 1287,
+    "unidade": "R$",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Perda mediana por vítima",
+    "valor": 296,
+    "unidade": "R$",
+    "periodo": "12 meses até abr/2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Vítimas com impacto significativo na saúde mental",
+    "valor": 76,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Brasileiros que confiam reconhecer um golpe digital (média global: 60%)",
+    "valor": 42,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Recebem abordagens fraudulentas várias vezes ao dia (3º lugar entre 42 países)",
+    "valor": 17,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Ligações telefônicas",
+    "valor": 53,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Aplicativos de mensagens instantâneas",
+    "valor": 49,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "E-mail",
+    "valor": 39,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "SMS",
+    "valor": 38,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Redes sociais",
+    "valor": 28,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Publicidade digital",
+    "valor": 19,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Plataformas de apostas",
+    "valor": 9,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Marketplaces",
+    "valor": 9,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Fraudes relacionadas a compras",
+    "valor": 22,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Promessas de dinheiro inesperado",
+    "valor": 17,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Falsas oportunidades de emprego",
+    "valor": 17,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Transferência bancária tradicional",
+    "valor": 33,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "Pagamento instantâneo (como o Pix)",
+    "valor": 32,
+    "unidade": "%",
+    "periodo": "2026",
+    "fonte": "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    "url_da_fonte": "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/"
+  },
+  {
+    "indicador": "PIB não realizado por crimes digitais (empresas + consumidores, metodologias distintas — não somar como cifra única)",
+    "valor": 57.8,
+    "unidade": "R$ bilhões/ano",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Perdas das organizações (cenário abrangente: 1,25 milhão de microempresas, entidades e órgãos públicos)",
+    "valor": 45.8,
+    "unidade": "R$ bilhões/ano",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "PIB não gerado pelos golpes contra consumidores (modelo fechado)",
+    "valor": 16.2,
+    "unidade": "R$ bilhões/ano",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Consumo das famílias que deixa de acontecer",
+    "valor": 13.1,
+    "unidade": "R$ bilhões/ano",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Renda do trabalho associada às perdas dos consumidores",
+    "valor": 5.2,
+    "unidade": "R$ bilhões/ano",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Postos de trabalho afetados (golpes contra consumidores)",
+    "valor": 160.3,
+    "unidade": "mil postos",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Postos de trabalho comprometidos (perdas das empresas)",
+    "valor": 622.6,
+    "unidade": "mil postos",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Micro, pequenas e médias empresas: fatia das perdas privadas (R$ 33,5 bilhões)",
+    "valor": 77.2,
+    "unidade": "%",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Comércio + indústria de transformação: fatia das perdas operacionais das organizações",
+    "valor": 42.9,
+    "unidade": "%",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "São Paulo + Minas Gerais + Paraná: fatia dos prejuízos empresariais",
+    "valor": 50.8,
+    "unidade": "%",
+    "periodo": "12 meses, estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "PIB que o país deixa de gerar para cada R$ 1 levado pelos golpistas",
+    "valor": 0.76,
+    "unidade": "R$ por R$ 1",
+    "periodo": "estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "De cada R$ 100 de renda, quanto iria para consumo (base do cálculo do INCC)",
+    "valor": 61.7,
+    "unidade": "R$ de cada R$ 100",
+    "periodo": "estudo de 04/12/2026",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Notificações de incidentes recebidas pela ANPD de empresas privadas em 2025 (0,23% do universo estimado atingido)",
+    "valor": 255,
+    "unidade": "notificações",
+    "periodo": "2025",
+    "fonte": "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    "url_da_fonte": "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/"
+  },
+  {
+    "indicador": "Registros de estelionato em 2018",
+    "valor": 426799,
+    "unidade": "registros",
+    "periodo": "2018",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Registros de estelionato em 2024",
+    "valor": 2193122,
+    "unidade": "registros",
+    "periodo": "2024",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Registros de estelionato em 2025",
+    "valor": 2261055,
+    "unidade": "registros",
+    "periodo": "2025",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Registros de estelionato por hora em 2025",
+    "valor": 258,
+    "unidade": "por hora",
+    "periodo": "2025",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Taxa nacional de estelionato",
+    "valor": 1059.4,
+    "unidade": "por 100 mil hab.",
+    "periodo": "2025",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Taxa de São Paulo (a maior do país)",
+    "valor": 1808.3,
+    "unidade": "por 100 mil hab.",
+    "periodo": "2025",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Crescimento dos registros desde 2018",
+    "valor": 429.8,
+    "unidade": "%",
+    "periodo": "2018 a 2025",
+    "fonte": "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    "url_da_fonte": "https://www.supersim.com.br/blog/golpes-no-brasil/"
+  },
+  {
+    "indicador": "Transações Pix em 2025 (R$ 35,36 trilhões movimentados)",
+    "valor": 79.8,
+    "unidade": "bilhões de transações",
+    "periodo": "2025",
+    "fonte": "Banco Central do Brasil (via LAI e levantamento com dados do BC)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Perdas com fraudes no Pix em 2023 (BC, via LAI)",
+    "valor": 2.91,
+    "unidade": "R$ bilhões",
+    "periodo": "2023",
+    "fonte": "Banco Central do Brasil (via LAI e levantamento com dados do BC)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Perdas com fraudes no Pix em 2024 (BC, via LAI, alta de 70%)",
+    "valor": 4.94,
+    "unidade": "R$ bilhões",
+    "periodo": "2024",
+    "fonte": "Banco Central do Brasil (via LAI e levantamento com dados do BC)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Pedidos de devolução pelo MED (nov/2021 a jun/2025), somando R$ 17,6 bilhões",
+    "valor": 11.2,
+    "unidade": "milhões de pedidos",
+    "periodo": "nov/2021 a jun/2025",
+    "fonte": "Banco Central do Brasil (via LAI e levantamento com dados do BC)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Do valor contestado no MED, quanto voltou às vítimas (R$ 1,4 bilhão de R$ 17,6 bilhões)",
+    "valor": 8.2,
+    "unidade": "%",
+    "periodo": "nov/2021 a jun/2025",
+    "fonte": "Banco Central do Brasil (via LAI e levantamento com dados do BC)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Prejuízo com golpes envolvendo Pix declarado pelo setor (2023 + 2024, alta de 43% de um ano para o outro)",
+    "valor": 2.7,
+    "unidade": "R$ bilhões",
+    "periodo": "2023 e 2024",
+    "fonte": "Febraban — perdas declaradas pelo setor bancário",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Perdas com fraudes e golpes declaradas pelo setor em 2023",
+    "valor": 8.6,
+    "unidade": "R$ bilhões",
+    "periodo": "2023",
+    "fonte": "Febraban — perdas declaradas pelo setor bancário",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Perdas com fraudes e golpes declaradas pelo setor em 2024 (alta de 17%)",
+    "valor": 10.1,
+    "unidade": "R$ bilhões",
+    "periodo": "2024",
+    "fonte": "Febraban — perdas declaradas pelo setor bancário",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Investimento do setor bancário em prevenção de fraudes e crimes cibernéticos em 2023",
+    "valor": 5,
+    "unidade": "R$ bilhões",
+    "periodo": "2023",
+    "fonte": "Febraban — perdas declaradas pelo setor bancário",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Perderam dinheiro com crime digital em 12 meses (definição ampla)",
+    "valor": 24,
+    "unidade": "% dos maiores de 16 anos",
+    "periodo": "out/2023 a set/2024",
+    "fonte": "Instituto DataSenado — Panorama Político 2024",
+    "url_da_fonte": "https://portal.clientesa.com.br/quando-o-golpista-usa-o-nome-da-empresa/"
+  },
+  {
+    "indicador": "Pessoas que perderam dinheiro com crime digital (estimativa)",
+    "valor": 40.85,
+    "unidade": "milhões de pessoas",
+    "periodo": "out/2023 a set/2024",
+    "fonte": "Instituto DataSenado — Panorama Político 2024",
+    "url_da_fonte": "https://portal.clientesa.com.br/quando-o-golpista-usa-o-nome-da-empresa/"
+  },
+  {
+    "indicador": "Vítimas de golpes com Pix ou boleto falso (estimativa)",
+    "valor": 24,
+    "unidade": "milhões de pessoas",
+    "periodo": "jul/2024 a jun/2025",
+    "fonte": "FBSP / Datafolha — pesquisa de vitimização (jul/2024 a jun/2025)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  },
+  {
+    "indicador": "Prejuízo estimado dessas vítimas (perda média de R$ 1.198)",
+    "valor": 29,
+    "unidade": "R$ bilhões",
+    "periodo": "jul/2024 a jun/2025",
+    "fonte": "FBSP / Datafolha — pesquisa de vitimização (jul/2024 a jun/2025)",
+    "url_da_fonte": "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/"
+  }
+]
