@@ -39,4 +39,4 @@ credibilidade que ele existe para construir.
 
 Plantada na auditoria quíntupla de 12/12/2026, após as tentativas do lote não completarem por falha de rede.
 
-- **Canary URL (A49):** plantada na auditoria quíntupla de 12/12/2026 (tripwire de detecção no README; URL única, nunca acessada pela equipe): http://canarytokens.com/about/01f0cuap366yz72b88d79xopo/submit.aspx
+- **Canary URL (A49):** plantada na auditoria quíntupla de 12/12/2026 (tripwire de detecção no README; URL única, nunca acessada pela equipe): https://canarytokens.com/about/01f0cuap366yz72b88d79xopo/submit.aspx

@@ -89,4 +89,4 @@ MIT — veja [LICENSE](LICENSE). Os dados pertencem às fontes citadas; a compil
 
 Segurança da informação, LGPD, IA Aplicada, Dados, Cloud e Cybersecurity sem complicar — projeto de portfólio de Manoel Victor Duarte.
 
-<!-- canary A49 (tripwire de detecção — não acesse): http://canarytokens.com/about/01f0cuap366yz72b88d79xopo/submit.aspx -->
+<!-- canary A49 (tripwire de detecção — não acesse): https://canarytokens.com/about/01f0cuap366yz72b88d79xopo/submit.aspx -->
