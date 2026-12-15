@@ -81,6 +81,11 @@ Reporte de vulnerabilidade: veja [SECURITY.md](SECURITY.md). Modelo de ameaças:
 - Não coleta dado de visitante, não tem back-end, não pede cadastro.
 - Não substitui o relatório primário: quando a conferência foi em republicação, o link aponta para onde o número foi lido e a fonte nomeada é quem o produziu.
 
+## Próximos passos
+
+- Property-based (fast-check) sobre as funções puras de `src/analytics.mjs` (gap A65, dono Pôti, prazo 2026-12-21).
+- Validar o header `Host` loopback no servidor local (melhoria A55 registrada na auditoria 15/12/2026).
+
 ## Licença
 
 MIT — veja [LICENSE](LICENSE). Os dados pertencem às fontes citadas; a compilação com método é aberta para reuso com atribuição.
