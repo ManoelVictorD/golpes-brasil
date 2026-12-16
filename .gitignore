@@ -3,3 +3,7 @@ coverage/
 dist/
 .DS_Store
 *.log
+reports/
+mutants/
+.stryker-tmp/
+.coverage
