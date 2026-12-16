@@ -44,7 +44,7 @@ function linkFonte(chave) {
 }
 
 for (const p of document.querySelectorAll("[data-fonte]")) {
-  p.append("Fonte: ", linkFonte(p.dataset.fonte));
+  p.replaceChildren("Fonte: ", linkFonte(p.dataset.fonte)); // substitui o pré-renderizado, sem duplicar
 }
 
 // ---------- KPIs de capa ----------
