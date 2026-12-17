@@ -44,7 +44,7 @@ function linkFonte(chave) {
 }
 
 for (const p of document.querySelectorAll("[data-fonte]")) {
-  p.replaceChildren("Fonte: ", linkFonte(p.dataset.fonte)); // substitui o pré-renderizado, sem duplicar
+  p.replaceChildren("Fonte: ", linkFonte(/** @type {any} */(p).dataset.fonte)); // substitui o pré-renderizado, sem duplicar
 }
 
 // ---------- KPIs de capa ----------
@@ -317,3 +317,18 @@ for (const item of A_VERIFICAR) {
   );
   verificarLista.append(li);
 }
+
+// Estado de erro (A95): falha inesperada de renderização vira aviso com
+// recuperação (recarregar), sem tela quebrada em silêncio.
+window.addEventListener("error", () => {
+  if (document.querySelector('[data-estado="erro"]')) return;
+  const aviso = document.createElement("p");
+  aviso.dataset.estado = "erro";
+  aviso.setAttribute("role", "alert");
+  aviso.textContent = "Erro ao montar parte da página. Recarregue para tentar de novo.";
+  document.querySelector("main")?.prepend(aviso);
+});
+
+// Estado carregando (A95): inicialização concluída — remove o skeleton
+// inicial do HTML (sem ele, a tela nunca fica presa em "Carregando…").
+document.querySelector('[data-estado="carregando"]')?.remove();

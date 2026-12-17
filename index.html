@@ -35,6 +35,7 @@
   </header>
 
   <main id="conteudo">
+<div data-estado="carregando" class="estado-carregando" role="status" aria-live="polite"><span class="estado-carregando__skeleton" aria-hidden="true"></span>Carregando…</div>
     <section class="kpis" aria-label="Números de capa">
       <article class="kpi"><p class="kpi-valor" id="kpi-contato">81%</p><p class="kpi-rotulo">dos brasileiros tiveram contato com tentativa de golpe em 12 meses</p><p class="fonte" data-fonte="gasa">Fonte: <a href="https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/" rel="noopener noreferrer">GASA / Opinium — O Estado dos Golpes no Brasil 2026</a></p></article>
       <article class="kpi"><p class="kpi-valor" id="kpi-vitimas">16,5 milhões</p><p class="kpi-rotulo">de adultos perderam dinheiro — prejuízo estimado de R$ 21,2 bilhões</p><p class="fonte" data-fonte="gasa">Fonte: <a href="https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/" rel="noopener noreferrer">GASA / Opinium — O Estado dos Golpes no Brasil 2026</a></p></article>
@@ -138,7 +139,7 @@
         <button type="button" id="exportar-json" class="botao botao-claro">Exportar JSON</button>
       </div>
       <p id="tabela-resumo" class="detalhe" aria-live="polite"></p>
-      <div class="tabela-wrap">
+      <div class="tabela-wrap" tabindex="0" role="region" aria-label="Tabela de indicadores rolável">
         <table id="tabela-indicadores">
           <thead><tr><th>Indicador</th><th>Valor</th><th>Período</th><th>Fonte</th></tr></thead>
           <tbody></tbody>
