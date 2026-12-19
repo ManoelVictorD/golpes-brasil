@@ -4,6 +4,10 @@ Dashboard público dos golpes no Brasil — **com fonte citada em cada número**
 
 **Demo ao vivo:** https://manoelvictord.github.io/golpes-brasil/
 
+## Captura de tela
+
+![Captura de tela da interface do projeto](tests/visual-regression/baseline-desktop.png)
+
 ## O problema
 
 Os dados de golpes existem, mas vivem espalhados e medem coisas diferentes:
