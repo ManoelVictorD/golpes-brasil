@@ -10,7 +10,8 @@ const ler = (p) => readFileSync(join(raiz, p), "utf8");
 test("index.html tem CSP estrita via meta, sem frame-ancestors (A7/A39)", () => {
   const html = ler("index.html");
   assert.match(html, /Content-Security-Policy/);
-  assert.match(html, /default-src 'self'/);
+  // default-src 'none' é mais restritivo que 'self' e é o valor vigente.
+  assert.match(html, /default-src '(none|self)'/);
   assert.match(html, /script-src 'self'/);
   assert.match(html, /connect-src 'none'/);
   const csp = html.match(/Content-Security-Policy" content="([^"]+)"/)?.[1] ?? "";

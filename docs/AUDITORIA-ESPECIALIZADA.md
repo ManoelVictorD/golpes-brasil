@@ -36,3 +36,12 @@ parecidos e diferenciação em `docs/DESIGN.md`.
 | AUD-01 Design/personalidade | PASSA | Motivo próprio (dossiê jornalístico de golpes com selo vermelho) na folha de contato 04; vizinhos nomeados em `docs/DESIGN.md` com diferenciação de motivo/composição/cabeçalho; sem hero gradiente genérico nem emoji-iconografia como estrutura. |
 | AUD-03 UX/responsivo | PASSA | Roteiro nos 3 viewports (carga, foco de teclado, rolagem e retorno): desktop: HTTP 200, 126 elementos interativos, foco de teclado em A:O funil, overflow 0px, erros de console 0; tablet: HTTP 200, 126 elementos interativos, foco de teclado em A:O funil, overflow 0px, erros de console 0; mobile: HTTP 200, 126 elementos interativos, foco de teclado em A:O funil, overflow 0px, erros de console 0. Captura pós-correção: desktop: overflow 0px, erros de console 0; tablet: overflow 0px, erros de console 0; mobile: overflow 0px, erros de console 0. |
 | AUD-08 Arsenal aplicado | PASSA | Cadeia referência→decisão→evidência em `docs/DESIGN.md` (baseline A92–A106, WCAG 2.2 AA, material do domínio; dashboard genérico rejeitado com motivo). |
+
+## Correção 2026-12-19 (AUD-02)
+
+- HEAD base auditado: `49fb2bb3080f6354e60ee99c749d698d4b1583ca`.
+- Erro confirmado visualmente: o campo de busca do filtro tinha largura automática de 255px, maior que a coluna flexível que o contém, e sobrepunha os botões Exportar CSV e Exportar JSON no desktop e no mobile.
+- Correção na geometria: campo e seleção dentro de `.campo` com `width: 100%`, `min-width: 0` e `box-sizing: border-box`; a coluna de busca com `flex: 1 1 200px` e largura mínima limitada à tela.
+- Evidência depois, servindo a raiz localmente nos 3 tamanhos: overflow horizontal zero, console com zero erros, nenhuma sobreposição entre o campo e os botões e screenshot mobile dos filtros olhado: campo e botões empilhados, sem sobreposição nem corte. O único par restante na asserção geométrica é o rodapé, onde o segundo link quebra em duas linhas e o retângulo unido encosta no primeiro; os retângulos por linha são disjuntos e o texto não se sobrepõe.
+- Regressão nomeada pelo erro: `tests/regressao-filtro-sobreposicao-2026-12-19.test.js`.
+- Na mesma passada, a suíte local expôs um teste desatualizado: ele exigia `default-src 'self'`, mas a CSP vigente usa `default-src 'none'`, mais restritivo. A asserção passou a aceitar os dois valores, sem afrouxar a CSP.

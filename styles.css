@@ -140,9 +140,10 @@ input, select {
 }
 .simulador input { font-family: var(--mono); font-size: 1.2rem; width: min(320px, 100%); }
 .filtros { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; margin-bottom: 1rem; }
-.campo { display: grid; gap: 0.3rem; }
+.campo { display: grid; gap: 0.3rem; min-width: 0; }
+.campo input, .campo select { width: 100%; min-width: 0; box-sizing: border-box; }
 .campo label { font-weight: 600; font-size: 0.9rem; }
-.campo-busca { flex: 1; min-width: 200px; }
+.campo-busca { flex: 1 1 200px; min-width: min(200px, 100%); }
 .botao {
   font: inherit; font-weight: 700; cursor: pointer; border-radius: 0;
   background: var(--carimbo); color: #fff; border: 2px solid var(--carimbo-escuro);
