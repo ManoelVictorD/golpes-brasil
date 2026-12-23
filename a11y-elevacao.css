@@ -2,3 +2,39 @@
 .skip-link{position:absolute;left:-9999px;top:0;padding:.6rem 1rem;background:#111827;color:#fff;z-index:9999}
 .skip-link:focus{left:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Cores forcadas (ESP-16): funil, serie, selo de alerta e estado de carregamento nao dependem so da cor das barras; barras viram Highlight com borda e o alerta ganha borda forte. */
+@media (forced-colors: active) {
+  body { background: Canvas; color: CanvasText; }
+  a { color: LinkText; }
+  button, input[type="button"], input[type="submit"] {
+    background: ButtonFace; color: ButtonText;
+    border: 1px solid ButtonText; box-shadow: none; }
+  button:disabled, input:disabled, select:disabled {
+    color: GrayText; border-color: GrayText; }
+  input, select, textarea { background: Field; color: FieldText;
+    border: 1px solid ButtonText; }
+  input[type="checkbox"], input[type="radio"], input[type="range"] {
+    accent-color: Highlight; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+  .skip-link, .pular { background: Canvas; color: LinkText;
+    border: 1px solid CanvasText; }
+  ::selection { background: Highlight; color: HighlightText; }
+  .kpi, .funil-etapa, .fonte-cartao, .simulador { background: Canvas;
+    color: CanvasText; border: 1px solid CanvasText; box-shadow: none; }
+  .secao-alerta { border: 2px solid Highlight; }
+  .botao, .botao-claro { background: ButtonFace; color: ButtonText;
+    border: 1px solid ButtonText; }
+  .ativa, [aria-pressed="true"] { background: Highlight;
+    color: HighlightText; border: 2px solid Highlight; font-weight: bold; }
+  .barra-fundo, .funil-barra-fundo { background: Canvas;
+    border: 1px solid CanvasText; }
+  .barra-preenchimento, .funil-barra, .serie-barra { background: Highlight;
+    border: 1px solid CanvasText; }
+  .estado-carregando { border: 1px dashed GrayText; }
+  .carimbo-titulo, .mostarda, .verde { font-weight: bold;
+    text-decoration: underline; }
+  .campo input, .campo-busca input { background: Field; color: FieldText;
+    border: 1px solid ButtonText; }
+  th, td { border: 1px solid CanvasText; }
+}
