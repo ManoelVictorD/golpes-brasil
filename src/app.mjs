@@ -272,7 +272,7 @@ function renderTabela() {
     );
     tbody.append(tr);
   }
-  resumo.textContent = `${visiveis.length} de ${INDICADORES.length} indicadores exibidos — todos com fonte citada.`;
+  resumo.textContent = `${visiveis.length} de ${INDICADORES.length} indicadores exibidos, todos com fonte citada.`;
 }
 filtroFonte.addEventListener("change", renderTabela);
 $("#filtro-busca").addEventListener("input", renderTabela);
@@ -312,7 +312,7 @@ for (const item of A_VERIFICAR) {
   a.rel = "noopener noreferrer";
   li.append(
     el("strong", null, item.rotulo),
-    el("span", "motivo", ` — ${item.motivo} `),
+    el("span", "motivo", `, ${item.motivo} `),
     a,
   );
   verificarLista.append(li);

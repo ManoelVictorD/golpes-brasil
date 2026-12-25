@@ -14,21 +14,21 @@
 
 export const FONTES = {
   gasa: {
-    nome: "GASA / Opinium — O Estado dos Golpes no Brasil 2026",
+    nome: "GASA / Opinium, O Estado dos Golpes no Brasil 2026",
     descricao:
       "Pesquisa online com 1.170 adultos brasileiros, 16/03 a 13/04/2026, ponderada por idade, gênero e região. Mede o relato das pessoas (tentativa, interação, perda), não registro oficial.",
     url: "https://novafmportal.com.br/165-mi-caem-em-golpes-no-brasil-perdem-r-211-bi-e-deixam-de-consumir-r-131-bi/",
   },
   incc: {
-    nome: "INCC + GASA — Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed., 04/12/2026)",
+    nome: "INCC + GASA, Cibercrime no Brasil: do golpe ao impacto na economia (2ª ed. 04/12/2026)",
     descricao:
       "Estudo do Instituto Nacional de Combate ao Cibercrime e Terrorismo com colaboração técnica da GASA. Impacto econômico estimado pela matriz de insumo-produto do IBGE (modelo fechado). Cenários, não queda observada do PIB.",
     url: "https://borainvestir.b3.com.br/noticias/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro/",
   },
   fbsp: {
-    nome: "FBSP — Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
+    nome: "FBSP, Anuário Brasileiro de Segurança Pública 2026 (20ª ed.)",
     descricao:
-      "Registros policiais de estelionato (boletins de ocorrência). Mede quem registrou, não quem caiu — a subnotificação é enorme (só 4% denunciam, segundo a GASA).",
+      "Registros policiais de estelionato (boletins de ocorrência). Mede quem registrou, não quem caiu, a subnotificação é enorme (só 4% denunciam, segundo a GASA).",
     url: "https://www.supersim.com.br/blog/golpes-no-brasil/",
   },
   bcb: {
@@ -38,19 +38,19 @@ export const FONTES = {
     url: "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/",
   },
   febraban: {
-    nome: "Febraban — perdas declaradas pelo setor bancário",
+    nome: "Febraban, perdas declaradas pelo setor bancário",
     descricao:
       "Prejuízo com fraudes e golpes declarado pelas instituições financeiras. Mede a perda reconhecida pelo setor, que também recai sobre os clientes.",
     url: "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/",
   },
   datasenado: {
-    nome: "Instituto DataSenado — Panorama Político 2024",
+    nome: "Instituto DataSenado, Panorama Político 2024",
     descricao:
       "Pesquisa telefônica nacional (out/2023 a set/2024): quem perdeu dinheiro com crime digital em 12 meses, definição ampla (clonagem de cartão, fraude na internet, invasão de conta).",
     url: "https://portal.clientesa.com.br/quando-o-golpista-usa-o-nome-da-empresa/",
   },
   fbspDatafolha: {
-    nome: "FBSP / Datafolha — pesquisa de vitimização (jul/2024 a jun/2025)",
+    nome: "FBSP / Datafolha, pesquisa de vitimização (jul/2024 a jun/2025)",
     descricao:
       "Estimativa de vítimas e prejuízo de golpes envolvendo Pix ou boleto falso. Recorte específico de meio de pagamento, não todos os golpes.",
     url: "https://cryptoid.com.br/mercado-financeiro/fraudes-no-pix-e-divisao-de-responsabilidades/",
@@ -92,7 +92,7 @@ export const INDICADORES = [
   { id: "meio-pix", grupo: "meios", rotulo: "Pagamento instantâneo (como o Pix)", valor: 32, unidade: "%", fonte: "gasa", periodo: "2026" },
 
   // --- Impacto econômico (INCC + GASA) ---
-  { id: "incc-pib-total", grupo: "economia", rotulo: "PIB não realizado por crimes digitais (empresas + consumidores, metodologias distintas — não somar como cifra única)", valor: 57.8, unidade: "R$ bilhões/ano", fonte: "incc", periodo: "12 meses, estudo de 04/12/2026" },
+  { id: "incc-pib-total", grupo: "economia", rotulo: "PIB não realizado por crimes digitais (empresas + consumidores, metodologias distintas, não somar como cifra única)", valor: 57.8, unidade: "R$ bilhões/ano", fonte: "incc", periodo: "12 meses, estudo de 04/12/2026" },
   { id: "incc-org", grupo: "economia", rotulo: "Perdas das organizações (cenário abrangente: 1,25 milhão de microempresas, entidades e órgãos públicos)", valor: 45.8, unidade: "R$ bilhões/ano", fonte: "incc", periodo: "12 meses, estudo de 04/12/2026" },
   { id: "incc-pib-consumidor", grupo: "economia", rotulo: "PIB não gerado pelos golpes contra consumidores (modelo fechado)", valor: 16.2, unidade: "R$ bilhões/ano", fonte: "incc", periodo: "12 meses, estudo de 04/12/2026" },
   { id: "incc-consumo", grupo: "economia", rotulo: "Consumo das famílias que deixa de acontecer", valor: 13.1, unidade: "R$ bilhões/ano", fonte: "incc", periodo: "12 meses, estudo de 04/12/2026" },
@@ -158,7 +158,7 @@ export const A_VERIFICAR = [
   },
   {
     rotulo: "Tipos mais citados por vítimas de golpes bancários: clonagem/troca de cartão 45%, WhatsApp 34%, falsa central 31%",
-    motivo: "Levantamento Febraban de jun/2025 citado em matéria; percentual é entre quem sofreu golpe ou tentativa — base diferente da GASA. Confirmar no Observatório de Golpes da Febraban antes de publicar como fato.",
+    motivo: "Levantamento Febraban de jun/2025 citado em matéria; percentual é entre quem sofreu golpe ou tentativa, base diferente da GASA. Confirmar no Observatório de Golpes da Febraban antes de publicar como fato.",
     onde: "https://www.correiogaucho.com.br/2026/12/golpes-na-internet-avancam-no-brasil.html",
   },
   {
@@ -186,9 +186,9 @@ export const GRUPOS = {
   meios: "Como o dinheiro sai",
   economia: "Impacto na economia",
   registro: "Registro policial",
-  "serie-estelionato": "Série histórica — registros de estelionato",
+  "serie-estelionato": "Série histórica, registros de estelionato",
   pix: "Pix e devolução (MED)",
-  "serie-pix": "Série — perdas com fraudes no Pix (BC)",
-  "serie-febraban": "Série — perdas declaradas pelo setor (Febraban)",
+  "serie-pix": "Série, perdas com fraudes no Pix (BC)",
+  "serie-febraban": "Série, perdas declaradas pelo setor (Febraban)",
   medicoes: "Outras medições de vítimas (definições diferentes)",
 };

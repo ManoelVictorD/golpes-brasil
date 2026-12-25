@@ -10,7 +10,7 @@ const nf1 = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 1, maximumFr
 const nf2 = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export function formatarNumero(valor) {
-  if (!Number.isFinite(valor)) return "—";
+  if (!Number.isFinite(valor)) return "-";
   if (Number.isInteger(valor)) return nf0.format(valor);
   if (Math.abs(valor) < 1) return nf2.format(valor);
   return nf1.format(valor);
