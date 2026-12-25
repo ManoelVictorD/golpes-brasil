@@ -53,9 +53,9 @@ test("formatarNumero/formatarValor: negativos, zero e unidade vazia", () => {
   assert.equal(formatarNumero(0), "0");
   assert.equal(formatarNumero(-1234), "-1.234");
   assert.equal(formatarNumero(0.5), "0,50");
-  assert.equal(formatarNumero("42"), "—"); // string não é número finito
+  assert.equal(formatarNumero("42"), "-"); // string não é número finito
   assert.equal(formatarValor({ valor: 10, unidade: "" }), "10");
-  assert.equal(formatarValor({ valor: Number.NaN, unidade: "%" }), "—%");
+  assert.equal(formatarValor({ valor: Number.NaN, unidade: "%" }), "-%");
 });
 
 test("simularImpacto: formatos aceitos e recusados na borda", () => {

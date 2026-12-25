@@ -22,8 +22,8 @@ test("formatarNumero usa pt-BR (milhar com ponto, decimal com vírgula)", () => 
   assert.equal(formatarNumero(2261055), "2.261.055");
   assert.equal(formatarNumero(1059.4), "1.059,4");
   assert.equal(formatarNumero(0.76), "0,76");
-  assert.equal(formatarNumero(Number.NaN), "—");
-  assert.equal(formatarNumero(Number.POSITIVE_INFINITY), "—");
+  assert.equal(formatarNumero(Number.NaN), "-");
+  assert.equal(formatarNumero(Number.POSITIVE_INFINITY), "-");
 });
 
 test("formatarValor junta número e unidade", () => {

@@ -1,5 +1,10 @@
 # Changelog — Golpes Brasil
 
+## [Não publicado]
+
+### Corrigido
+- Afirmações do placeholder de número inválido atualizadas de travessão para hífen, acompanhando o texto visível atual (auditoria quíntupla de 2026-12-25).
+
 ## 1.0.0 — 2026-12-12
 
 - Dashboard público dos golpes no Brasil com fonte citada em cada
