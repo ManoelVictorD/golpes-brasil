@@ -22,7 +22,7 @@
     "design-lint": "node scripts/design-lint.mjs"
   },
   "devDependencies": {
-    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/core": "^10.2.0",
     "axe-core": "4.14.1",
     "playwright-core": "^1.55.0",
     "pngjs": "7.0.0",
