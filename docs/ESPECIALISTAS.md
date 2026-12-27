@@ -82,3 +82,16 @@ desativado e falha a corrigir na mesma passada, nunca estado aceito.
 | AUD-07 Full stack | PASSA | CI completo no HEAD resultante desta passada |
 | AUD-08 Arsenal aplicado | PASSA | Cobertura total de linguagem e CI sempre ativo incorporados |
 | AUD-09 Cetico | PASSA | Diff conferido contra as classes; nada enfraquecido nem suprimido |
+
+## Passada ESP-08 a ESP-14 em 2026-12-27 (baseline A183)
+
+Vereditos amarrados ao HEAD base `5a98f071d23e73fbacf9d15f060a5a8b3bef43f2` e aplicados no commit
+desta passada, um dono por repositório, sem exceção escondida.
+
+- ESP-08 desktop: N/A por superfície inexistente. O `docs/DESKTOP.md` é molde de planejamento, não produto: não há Electron, binário desktop nem fuse neste painel estático de golpes.
+- ESP-09 IoT: N/A nomeado. Sem firmware, sensor ou aparelho; os números vêm de fontes públicas citadas, como GASA, INCC, FBSP, Banco Central, Febraban e DataSenado.
+- ESP-10 cloud e SRE: N/A nomeado com decisão registrada em `docs/SLO.md`. A página não é cliente de serviço com cota: nenhum número é buscado em rede ao abrir, tudo é dado estático versionado.
+- ESP-11 ofensiva: N/A nomeado. Sem WebSocket em código ou dependência e sem servidor próprio; o painel é site estático e o servidor local de desenvolvimento só entrega arquivo.
+- ESP-12 defensiva: PASSA. PW.8 decidido antes: partição do simulador de impacto, porque revisão não prova coerção de tipo nem teto plausível; CI com cobertura, mutação e typecheck executou, sem achado aberto nesta passada.
+- ESP-13 privacidade: PASSA. Programa do art. 50 no `PRIVACY.md` registrando a ausência fundamentada de dado pessoal no fluxo e o cuidado proporcional com o valor digitado no simulador.
+- ESP-14 QA: PASSA. `tests/particao-equivalencia-esp14.test.js` exerce 8 de 8 partições do valor perdido, incluindo negativo, acima do teto, texto sem número e tipo errado.
