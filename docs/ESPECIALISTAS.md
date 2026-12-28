@@ -95,3 +95,4 @@ desta passada, um dono por repositório, sem exceção escondida.
 - ESP-12 defensiva: PASSA. PW.8 decidido antes: partição do simulador de impacto, porque revisão não prova coerção de tipo nem teto plausível; CI com cobertura, mutação e typecheck executou, sem achado aberto nesta passada.
 - ESP-13 privacidade: PASSA. Programa do art. 50 no `PRIVACY.md` registrando a ausência fundamentada de dado pessoal no fluxo e o cuidado proporcional com o valor digitado no simulador.
 - ESP-14 QA: PASSA. `tests/particao-equivalencia-esp14.test.js` exerce 8 de 8 partições do valor perdido, incluindo negativo, acima do teto, texto sem número e tipo errado.
+- Correção da varredura semanal de 28/12/2026 (frente B): clichê de padrão de IA retirado do rodapé da página e do README, trocado por texto do domínio de golpes com fonte citada; detector de sinais de padrão de IA rerodado onde aplicável, design e conteúdo aprovado preservados.
