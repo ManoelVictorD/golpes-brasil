@@ -96,3 +96,23 @@ desta passada, um dono por repositório, sem exceção escondida.
 - ESP-13 privacidade: PASSA. Programa do art. 50 no `PRIVACY.md` registrando a ausência fundamentada de dado pessoal no fluxo e o cuidado proporcional com o valor digitado no simulador.
 - ESP-14 QA: PASSA. `tests/particao-equivalencia-esp14.test.js` exerce 8 de 8 partições do valor perdido, incluindo negativo, acima do teto, texto sem número e tipo errado.
 - Correção da varredura semanal de 28/12/2026 (frente B): clichê de padrão de IA retirado do rodapé da página e do README, trocado por texto do domínio de golpes com fonte citada; detector de sinais de padrão de IA rerodado onde aplicável, design e conteúdo aprovado preservados.
+
+## ESP-15 a ESP-21, 2026-12-28
+
+- ESP-15 imagem responsiva: N/A nomeado. O painel nao usa imagem
+  raster de conteudo; graficos do tamanho do golpe sao desenho
+  vetorial e numero com fonte.
+- ESP-16 titulo de pagina: PASSA. Titulo descritivo unico no
+  index.html prometendo fonte em cada numero, vista unica.
+- ESP-17 excecao capturada: PASSA. Varredura executada; as capturas
+  de sondagem de navegador justificam no lugar a ausencia de cache
+  e a tentativa do proximo nome.
+- ESP-18 variavel de ambiente: PASSA. .env.example novo com QA, CI
+  e raiz ESP-14, sem valor real, e protecao de .env no .gitignore.
+- ESP-19 revisao de dependencia: PASSA conferido no ci.yml, pull
+  request, SHA completo e fail-on-severity high.
+- ESP-20 alerta acionavel: PASSA. Criterio no docs/SLO.md para
+  numero sem fonte viva ou coeficiente divergente da citacao.
+- ESP-21 esquema de dados de modelo: N/A nomeado. Sem treino nem
+  servico de modelo; o simulador aplica coeficiente publicado sobre
+  o valor digitado, sem inferencia.

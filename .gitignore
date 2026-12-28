@@ -7,3 +7,8 @@ reports/
 mutants/
 .stryker-tmp/
 .coverage
+
+# Variaveis de ambiente (exemplo versionado, valores reais fora)
+.env
+.env.*
+!.env.example
